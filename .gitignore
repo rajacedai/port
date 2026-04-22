@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+._*
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Claude Code
+.claude/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Build artifacts (none today, but future-proofing)
+dist/
+build/
+.cache/
