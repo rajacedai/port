@@ -10,33 +10,141 @@
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://srajesh.com.np/">
 
+  <!-- Theme / PWA -->
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="manifest" href="/site.webmanifest">
+
   <!-- Open Graph -->
   <meta property="og:title" content="Rajesh Sharma — SEO & Digital Marketing Specialist">
   <meta property="og:description" content="Helping brands dominate search rankings and scale digital growth.">
   <meta property="og:url" content="https://srajesh.com.np/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Rajesh Sharma Portfolio">
+  <meta property="og:locale" content="en_US">
+  <!-- TODO: REAL_DATA — add /assets/og-image.jpg (1200x630) -->
+  <meta property="og:image" content="https://srajesh.com.np/assets/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Rajesh Sharma — SEO & Digital Marketing Specialist">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Rajesh Sharma — SEO & Digital Marketing Specialist">
   <meta name="twitter:description" content="Helping brands dominate search rankings and scale digital growth.">
+  <meta name="twitter:image" content="https://srajesh.com.np/assets/og-image.jpg">
+  <meta name="twitter:creator" content="@RajAce_1738">
 
-  <!-- Structured Data -->
+  <!-- TODO: REAL_DATA — Search Console verification. Replace with your token. -->
+  <!-- <meta name="google-site-verification" content="YOUR_GSC_TOKEN_HERE"> -->
+
+  <!-- Structured Data: Person -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "Person",
     "name": "Rajesh Sharma",
     "url": "https://srajesh.com.np",
+    "image": "https://srajesh.com.np/assets/og-image.jpg",
     "jobTitle": "SEO Specialist & Digital Marketing Specialist",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Raise Rank",
+      "url": "https://raiserank.com.np"
+    },
     "sameAs": [
       "https://www.facebook.com/share/1EZq87Apz3/",
       "https://www.instagram.com/cannotdecidemyusername",
       "https://x.com/RajAce_1738",
       "https://www.linkedin.com/in/rajesh-sharma-2702b61a2"
     ],
-    "knowsAbout": ["SEO", "Digital Marketing", "Content Strategy", "Analytics", "PPC"]
+    "knowsAbout": ["SEO", "Digital Marketing", "Content Strategy", "Analytics", "PPC", "Local SEO", "Technical SEO"],
+    "address": {
+      "@type": "PostalAddress",
+      "addressCountry": "NP"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: WebSite (sitelinks search box eligibility) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Rajesh Sharma Portfolio",
+    "url": "https://srajesh.com.np",
+    "inLanguage": "en"
+  }
+  </script>
+
+  <!-- Structured Data: ProfessionalService -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "Rajesh Sharma — SEO & Digital Marketing",
+    "url": "https://srajesh.com.np",
+    "areaServed": {
+      "@type": "Country",
+      "name": "Nepal"
+    },
+    "priceRange": "$$",
+    "serviceType": ["SEO Strategy", "Digital Marketing", "Content Strategy", "Analytics & Growth"],
+    "provider": {
+      "@type": "Person",
+      "name": "Rajesh Sharma"
+    }
+  }
+  </script>
+
+  <!-- Structured Data: FAQPage (matches FAQ section below) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "How long before SEO shows results?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Typically 3 to 6 months for early signals in competitive niches; local SEO can show movement in 4 to 8 weeks. I set 90-day checkpoints so you see compounding progress, not guesswork."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you offer one-off audits, or only retainers?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. A one-off technical + content audit is a great first step. Ongoing retainers are for brands who want compounding growth month after month."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Which industries have you worked with?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "E-commerce, SaaS, local service businesses (dining, travel, home services), and wellness/yoga. If your audience uses search, the same principles apply."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Do you do paid ads too, or only SEO?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Both. Integrated search — SEO + Google Ads working together — outperforms either in isolation, especially for bottom-funnel intent."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can you work with international clients?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. I'm based in Nepal and work remotely with clients globally. Async-first, with weekly check-ins."
+        }
+      }
+    ]
   }
   </script>
 
@@ -46,6 +154,17 @@
   <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
   <link rel="stylesheet" href="style.css">
+
+  <!-- TODO: REAL_DATA — Google Analytics 4. Replace G-XXXXXXXXXX and uncomment. -->
+  <!--
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+  -->
 </head>
 <body>
   <!-- Cursor follower -->
@@ -504,6 +623,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js" defer></script>
 </body>
 </html>
