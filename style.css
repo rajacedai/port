@@ -2,14 +2,16 @@
    DESIGN SYSTEM & VARIABLES
    ============================ */
 :root {
-  --bg: #0a0a0f;
-  --bg-elevated: #12121a;
-  --bg-card: #16161f;
-  --text: #f0ece5;
-  --text-muted: #8a8a9a;
-  --accent: #c8ff00;
-  --accent-secondary: #6c63ff;
-  --gradient: linear-gradient(135deg, #c8ff00 0%, #6c63ff 100%);
+  /* Palette — matches raiserank.com.np (light theme, slate + blue) */
+  --bg: #FFFFFF;
+  --bg-elevated: #F8FAFC;   /* slate-50 */
+  --bg-card: #F1F5F9;       /* slate-100 */
+  --text: #1E293B;          /* slate-900 */
+  --text-muted: #64748B;    /* slate-500 */
+  --accent: #2563EB;        /* blue-600 */
+  --accent-secondary: #3B82F6; /* blue-500 — used only for gradient accents */
+  --border: #E2E8F0;        /* slate-200 */
+  --gradient: linear-gradient(135deg, #2563EB 0%, #3B82F6 100%);
   --font-display: 'Syne', sans-serif;
   --font-body: 'Space Grotesk', sans-serif;
   --font-accent: 'Inter', sans-serif;
@@ -57,13 +59,12 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   position: fixed;
   width: 40px;
   height: 40px;
-  border: 1px solid rgba(200, 255, 0, 0.4);
+  border: 1px solid rgba(37, 99, 235, 0.5);
   border-radius: 50%;
   pointer-events: none;
   z-index: 9999;
   transform: translate(-50%, -50%);
   transition: width 0.3s var(--ease), height 0.3s var(--ease), border-color 0.3s;
-  mix-blend-mode: difference;
 }
 
 .cursor-dot {
@@ -162,7 +163,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 
 .nav.scrolled {
-  background: rgba(10, 10, 15, 0.85);
+  background: rgba(241, 245, 249, 0.85);
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   padding: 14px 40px;
@@ -325,7 +326,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   font-size: clamp(8rem, 22vw, 20rem);
   font-weight: 800;
   color: transparent;
-  -webkit-text-stroke: 1px rgba(200, 255, 0, 0.06);
+  -webkit-text-stroke: 1px rgba(37, 99, 235, 0.06);
   line-height: 1;
   pointer-events: none;
   user-select: none;
@@ -584,7 +585,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   content: '';
   position: absolute;
   inset: 0;
-  background: linear-gradient(135deg, rgba(200, 255, 0, 0.05), rgba(108, 99, 255, 0.05));
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.05), rgba(59, 130, 246, 0.05));
 }
 
 .about-image-border {
@@ -618,8 +619,8 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 .about-marquee {
   margin-top: 48px;
   overflow: hidden;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
   padding: 16px 0;
 }
 
@@ -675,7 +676,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 .service-card {
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.04);
   border-radius: var(--radius);
   padding: 40px;
   position: relative;
@@ -684,7 +685,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 
 .service-card:hover {
-  border-color: rgba(200, 255, 0, 0.15);
+  border-color: rgba(37, 99, 235, 0.15);
   transform: translateY(-4px);
 }
 
@@ -731,7 +732,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 .service-tags span {
   padding: 4px 12px;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   border-radius: 100px;
   font-family: var(--font-accent);
   font-size: 0.65rem;
@@ -747,7 +748,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   font-family: var(--font-display);
   font-size: 4rem;
   font-weight: 800;
-  color: rgba(255, 255, 255, 0.02);
+  color: rgba(15, 23, 42, 0.02);
   line-height: 1;
 }
 
@@ -788,14 +789,14 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   grid-template-columns: 1fr 1.4fr;
   gap: 40px;
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.04);
   border-radius: var(--radius);
   overflow: hidden;
   transition: border-color 0.4s, transform 0.3s var(--ease);
 }
 
 .case:hover {
-  border-color: rgba(200, 255, 0, 0.1);
+  border-color: rgba(37, 99, 235, 0.1);
   transform: translateY(-2px);
 }
 
@@ -811,14 +812,14 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   width: 100%;
   height: 100%;
   min-height: 300px;
-  background: linear-gradient(135deg, var(--accent, #6C63FF), rgba(10, 10, 15, 0.8));
+  background: linear-gradient(135deg, var(--accent, #2563EB), rgba(241, 245, 249, 0.8));
   display: flex;
   align-items: center;
   justify-content: center;
   font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 700;
-  color: rgba(255, 255, 255, 0.8);
+  color: rgba(15, 23, 42, 0.8);
   position: relative;
   overflow: hidden;
 }
@@ -827,7 +828,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   content: '';
   position: absolute;
   inset: 0;
-  background: radial-gradient(circle at 30% 70%, rgba(255, 255, 255, 0.08), transparent);
+  background: radial-gradient(circle at 30% 70%, rgba(15, 23, 42, 0.08), transparent);
 }
 
 .case-info {
@@ -937,7 +938,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   min-width: 100%;
   padding: 48px;
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.04);
   border-radius: var(--radius);
 }
 
@@ -968,7 +969,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   height: 48px;
   border-radius: 50%;
   background: var(--bg-elevated);
-  border: 1px solid rgba(200, 255, 0, 0.2);
+  border: 1px solid rgba(37, 99, 235, 0.2);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1004,7 +1005,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(15, 23, 42, 0.1);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1026,7 +1027,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   width: 8px;
   height: 8px;
   border-radius: 50%;
-  background: rgba(255, 255, 255, 0.15);
+  background: rgba(15, 23, 42, 0.15);
   transition: background 0.3s, transform 0.3s;
 }
 
@@ -1056,7 +1057,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   left: 0;
   right: 0;
   height: 1px;
-  background: linear-gradient(90deg, transparent, rgba(200, 255, 0, 0.2), transparent);
+  background: linear-gradient(90deg, transparent, rgba(37, 99, 235, 0.2), transparent);
 }
 
 .contact-inner {
@@ -1100,21 +1101,21 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
   gap: 16px;
   padding: 20px 24px;
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(15, 23, 42, 0.04);
   border-radius: var(--radius-sm);
   transition: border-color 0.3s, background 0.3s;
 }
 
 a.contact-option:hover {
-  border-color: rgba(200, 255, 0, 0.2);
-  background: rgba(200, 255, 0, 0.03);
+  border-color: rgba(37, 99, 235, 0.2);
+  background: rgba(37, 99, 235, 0.03);
 }
 
 .contact-option-icon {
   width: 44px;
   height: 44px;
   border-radius: 50%;
-  background: rgba(200, 255, 0, 0.06);
+  background: rgba(37, 99, 235, 0.06);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -1166,7 +1167,7 @@ a.contact-option:hover .contact-arrow {
   padding: 16px 0 8px;
   background: transparent;
   border: none;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.1);
   color: var(--text);
   font-family: var(--font-body);
   font-size: 1rem;
@@ -1244,7 +1245,7 @@ a.contact-option:hover .contact-arrow {
 
 .form-submit:hover {
   transform: scale(1.03);
-  box-shadow: 0 0 40px rgba(200, 255, 0, 0.2);
+  box-shadow: 0 0 40px rgba(37, 99, 235, 0.2);
 }
 
 @media (max-width: 768px) {
@@ -1257,7 +1258,7 @@ a.contact-option:hover .contact-arrow {
    ============================ */
 .footer {
   padding: 24px 40px;
-  border-top: 1px solid rgba(255, 255, 255, 0.04);
+  border-top: 1px solid rgba(15, 23, 42, 0.04);
 }
 
 .footer-inner {
@@ -1302,7 +1303,7 @@ a.contact-option:hover .contact-arrow {
   width: 36px;
   height: 36px;
   border-radius: 50%;
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(15, 23, 42, 0.08);
   color: var(--text-muted);
   transition: all 0.3s var(--ease);
 }
@@ -1335,8 +1336,8 @@ a.contact-option:hover .contact-arrow {
   padding: 60px 40px 40px;
   max-width: 1400px;
   margin: 0 auto;
-  border-top: 1px solid rgba(255, 255, 255, 0.06);
-  border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+  border-top: 1px solid rgba(15, 23, 42, 0.06);
+  border-bottom: 1px solid rgba(15, 23, 42, 0.06);
 }
 
 .clients-inner {
@@ -1439,14 +1440,14 @@ a.contact-option:hover .contact-arrow {
   position: relative;
   padding: 36px 28px 32px;
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(15, 23, 42, 0.06);
   border-radius: var(--radius);
   transition: transform 0.4s var(--ease), border-color 0.3s var(--ease), background 0.3s var(--ease);
 }
 
 .process-step:hover {
   transform: translateY(-4px);
-  border-color: rgba(200, 255, 0, 0.25);
+  border-color: rgba(37, 99, 235, 0.25);
   background: var(--bg-elevated);
 }
 
@@ -1459,7 +1460,7 @@ a.contact-option:hover .contact-arrow {
   color: var(--accent);
   margin-bottom: 20px;
   padding: 4px 10px;
-  border: 1px solid rgba(200, 255, 0, 0.25);
+  border: 1px solid rgba(37, 99, 235, 0.25);
   border-radius: 999px;
 }
 
@@ -1516,13 +1517,13 @@ a.contact-option:hover .contact-arrow {
 
 .faq-item {
   background: var(--bg-card);
-  border: 1px solid rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(15, 23, 42, 0.06);
   border-radius: var(--radius-sm);
   transition: border-color 0.3s var(--ease), background 0.3s var(--ease);
 }
 
 .faq-item[open] {
-  border-color: rgba(200, 255, 0, 0.2);
+  border-color: rgba(37, 99, 235, 0.2);
   background: var(--bg-elevated);
 }
 
@@ -1573,8 +1574,8 @@ a.contact-option:hover .contact-arrow {
    CONTACT CTA (Book-a-call) variant
    ============================ */
 .contact-option-cta {
-  background: linear-gradient(135deg, rgba(200, 255, 0, 0.08), rgba(108, 99, 255, 0.06));
-  border-color: rgba(200, 255, 0, 0.2);
+  background: linear-gradient(135deg, rgba(37, 99, 235, 0.08), rgba(59, 130, 246, 0.06));
+  border-color: rgba(37, 99, 235, 0.2);
 }
 
 .contact-option-cta .contact-option-label {
