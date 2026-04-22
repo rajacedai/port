@@ -54,6 +54,20 @@ a { color: inherit; text-decoration: none; }
 img { max-width: 100%; display: block; }
 button { border: none; background: none; cursor: pointer; font-family: inherit; color: inherit; }
 
+/* Keyboard-only focus ring (mouse clicks don't trigger) */
+:focus { outline: none; }
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 2px;
+}
+.nav-logo:focus-visible,
+.hero-cta:focus-visible,
+.form-submit:focus-visible,
+.contact-option:focus-visible {
+  outline-offset: 4px;
+}
+
 /* ============================
    CUSTOM CURSOR (desktop only)
    ============================ */
@@ -1171,7 +1185,6 @@ a.contact-option:hover .contact-arrow {
   color: var(--text);
   font-family: var(--font-body);
   font-size: 1rem;
-  outline: none;
   transition: border-color 0.3s;
   resize: none;
 }
