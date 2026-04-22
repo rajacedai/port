@@ -39,9 +39,11 @@ body {
   font-family: var(--font-body);
   background: var(--bg);
   color: var(--text);
-  overflow-x: hidden;
+  overflow-x: clip;
   line-height: 1.6;
 }
+
+html { overflow-x: clip; }
 
 ::selection {
   background: var(--accent);
@@ -360,11 +362,13 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 .hero-title {
   font-family: var(--font-display);
-  font-size: clamp(2.8rem, 7.5vw, 6.5rem);
+  font-size: clamp(2.4rem, 5.5vw, 5rem);
   font-weight: 800;
   line-height: 1.05;
   letter-spacing: -0.03em;
   margin-bottom: 40px;
+  max-width: 100%;
+  overflow-wrap: break-word;
 }
 
 .hero-line {
@@ -449,15 +453,16 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 
 .hero-stats {
-  position: absolute;
-  bottom: 60px;
-  right: 40px;
   display: flex;
-  gap: 48px;
+  gap: 56px;
+  margin-top: 72px;
+  flex-wrap: wrap;
+  border-top: 1px solid var(--border);
+  padding-top: 28px;
 }
 
 .stat {
-  text-align: right;
+  text-align: left;
 }
 
 .stat-number {
@@ -485,17 +490,12 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 }
 
 @media (max-width: 768px) {
-  .hero { padding: 100px 20px 140px; }
+  .hero { padding: 100px 20px 60px; }
   .hero-scroll-indicator { display: none; }
   .hero-stats {
-    position: relative;
-    bottom: auto;
-    right: auto;
-    margin-top: 60px;
+    margin-top: 48px;
     gap: 24px;
-    flex-wrap: wrap;
   }
-  .stat { text-align: left; }
   .hero-bottom { flex-direction: column; align-items: flex-start; }
 }
 
@@ -537,7 +537,7 @@ button { border: none; background: none; cursor: pointer; font-family: inherit; 
 
 .section-grid {
   display: grid;
-  grid-template-columns: 1fr 1.2fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
   gap: 80px;
   align-items: start;
 }
